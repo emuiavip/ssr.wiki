@@ -5,17 +5,17 @@
 ## 操作步骤
 
 1.前往Github下载最新版本[stairspeedtest-reborn](https://github.com/tindy2013/stairspeedtest-reborn/releases)下载；
+
 [![img](https://fondofeng.com/usr/uploads/2020/09/2908931305.png)](https://fondofeng.com/usr/uploads/2020/09/2908931305.png)
 
-
-
-
 2.解压压缩包并双击 `webgui` ，打开浏览器图形化界面；
+
 [![img](https://fondofeng.com/usr/uploads/2020/09/1077254824.png)](https://fondofeng.com/usr/uploads/2020/09/1077254824.png)
+
 3.在浏览器界面下自定义测速设置，点击提交；
+
 [![img](https://fondofeng.com/usr/uploads/2020/09/2766952272.png)](https://fondofeng.com/usr/uploads/2020/09/2766952272.png)
 关于各项设置的一些说明
-
 
 
 |    设置项     |                             说明                             |
@@ -29,10 +29,6 @@
 
 4.等待全部节点测速完成，即可在浏览器界面或者 `results` 内查看测速信息。
 [![img](https://fondofeng.com/usr/uploads/2020/09/4213922093.png)](https://fondofeng.com/usr/uploads/2020/09/4213922093.png)
-
-
-
-
 
 ## 偏好设置
 
