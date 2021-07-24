@@ -4,7 +4,7 @@
 
 ## 操作步骤
 
-1.前往Github下载最新版本[Github]([Releases · tindy2013/stairspeedtest-reborn (github.com)](https://github.com/tindy2013/stairspeedtest-reborn/releases))下载；
+1.前往Github下载最新版本[stairspeedtest-reborn](https://github.com/tindy2013/stairspeedtest-reborn/releases)下载；
 [![img](https://fondofeng.com/usr/uploads/2020/09/2908931305.png)](https://fondofeng.com/usr/uploads/2020/09/2908931305.png)
 
 
