@@ -296,9 +296,8 @@
 - 可登陆、点赞等
 - 必须Safari安装，同时需要挂梯子才能使用，否则会提示地区不支持
 - 可换区（根据节点地区自动切换）
-
 - 安装TikTok Web
-  安装地址：[抖音国际版（TikTok）- Web](https://od.aneeo.com/show/Tools/TikTok-Web/TikTok Web.mobileconfig)
+  安装地址：[抖音国际版（TikTok）- Web (aneeo.com)](https://od.aneeo.com/show/Tools/TikTok-Web/TikTok Web.mobileconfig)
 - 挂梯子直接使用（换区就是换节点）
 
 
