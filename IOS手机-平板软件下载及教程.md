@@ -16,18 +16,6 @@
 
 **登录如果出现停用/禁用/验证问题/双重认证/或无法下载小火箭就换下一个账号挨个试！**
 
-**账号：share022@shadowrocket.online 密码： 55FREE@shadowrocket.online**
-
-**账号：share023@shadowrocket.online  密码：55FREE@shadowrocket.online**
-
-**账号：share024@shadowrocket.online  密码：55FREE@shadowrocket.online**
-
-**账号：share025@shadowrocket.online  密码：55FREE@shadowrocket.online**
-
-**账号：share026@shadowrocket.online  密码：55FREE@shadowrocket.online**
-
-以上账号无法使用的按照下面提示获取最新账号密码：
-
 1：**登录：****https://rousong.net/a/1031.html**  **最下面 “应用免费下载” 获取最新账号密码  需根据网站提示获取最新密码后才可以获得ID密码**
 
 2：搜索下载软件 Shadowrocket，必须是全英文的，图标不一样的不要下，要完全匹配， （如果下载客户端提示需要2.99刀，无需理会，直接正常下载即可，这个情况主要是从“已购项目”不小心把这条购买记录删了，就会这样。但不影响正常下载。实在不行就换个账号） 下载完成后，及时在AppStore里注销掉共享ID，换回你自己的ID，以免隐私泄露。
